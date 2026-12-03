@@ -1,6 +1,6 @@
 # Awesome Power Market Data
 
-A curated list of free data sources and open-source tools for the North American wholesale power markets: transmission (OASIS), ISO and RTO prices, FERC filings, EIA statistics and grid data.
+A curated list of free data sources and open-source tools for the North American wholesale power markets: transmission capacity and reservations, ISO and RTO prices, FERC filings, EIA statistics and grid data.
 
 It is for the developers, analysts and data engineers who build tools for energy traders, schedulers, originators and market researchers. Each entry says what the source holds and how you get to it.
 
@@ -8,7 +8,7 @@ Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), or ask a que
 
 ## Contents
 
-- [Transmission (OASIS)](#transmission-oasis)
+- [Transmission](#transmission)
 - [ISO and RTO market data](#iso-and-rto-market-data)
 - [FERC](#ferc)
 - [EIA](#eia)
@@ -16,19 +16,19 @@ Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md), or ask a que
 - [Open-source libraries](#open-source-libraries)
 - [AI assistants (MCP servers)](#ai-assistants-mcp-servers)
 
-## Transmission (OASIS)
+## Transmission
 
-OASIS (Open Access Same-Time Information System) is where transmission providers post available capacity and where customers request and reserve transmission service.
+Under FERC rules, each transmission provider runs a public website where it posts available capacity and where customers request and reserve transmission service.
 
-- [OATI webOASIS](https://www.oasis.oati.com) - Hosts the OASIS sites of most transmission providers outside the ISOs. Each site posts paths, available transfer capability and transmission service requests. Most access, and all requests and reservations, need a registered account with a digital certificate.
-- [CAISO OASIS](http://oasis.caiso.com) - California ISO's public data site: prices, load, transmission and market results, with a download API.
-- [NAESB WEQ OASIS standards](https://www.naesb.org/weq/weq_oasis.asp) - The business practice standards that define OASIS data, templates and request rules.
+- [OATI transmission sites](https://www.oasis.oati.com) - OATI hosts the transmission posting sites of most transmission providers outside the ISOs. Each site posts paths, available transfer capability and transmission service requests. Most access, and all requests and reservations, need a registered account with a digital certificate.
+- [CAISO public data site](http://oasis.caiso.com) - California ISO's public data site: prices, load, transmission and market results, with a download API.
+- [NAESB transmission business practice standards](https://www.naesb.org/weq/weq_oasis.asp) - The standards that define the posted transmission data, the request templates and the request rules.
 
 ## ISO and RTO market data
 
 Locational marginal prices (LMPs), load, generation and market results. Most ISOs ask you to register, free of charge, before you use their API.
 
-- [CAISO OASIS](http://oasis.caiso.com) - Day-ahead and real-time LMPs, ancillary services and load for California and the Western Energy Imbalance Market.
+- [CAISO public data site](http://oasis.caiso.com) - Day-ahead and real-time LMPs, ancillary services and load for California and the Western Energy Imbalance Market.
 - [ERCOT data products](https://www.ercot.com/mp/data-products) - Catalog of ERCOT reports; the [ERCOT Public API](https://apiexplorer.ercot.com) serves them as JSON.
 - [ISO New England web services](https://webservices.iso-ne.com) - API for ISO-NE prices, load and fuel mix. The [ISO Express](https://www.iso-ne.com/markets-operations/iso-express) pages give the same data as files.
 - [IESO public reports](https://reports-public.ieso.ca/public/) - Ontario market reports, including intertie and price files.
@@ -68,7 +68,7 @@ Locational marginal prices (LMPs), load, generation and market results. Most ISO
 
 MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, GitHub Copilot and Cursor read live data.
 
-- [PowerStation](https://github.com/Power-Station-Platform/powerstation-plugin) - Hosted MCP server for OASIS transmission requests and available capacity, ISO LMPs, FERC EQR summaries, and your own deals and e-tags. Free account; some tools need a subscription. Maintained by the publisher of this list.
+- [PowerStation](https://github.com/Power-Station-Platform/powerstation-plugin) - Hosted MCP server for transmission capacity and reservations from about 60 transmission providers, ISO LMPs, FERC EQR summaries, and your own deals and e-tags. Free account; some tools need a subscription. Maintained by the publisher of this list.
 
 ## License
 
