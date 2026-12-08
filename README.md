@@ -68,6 +68,7 @@ Locational marginal prices (LMPs), load, generation and market results. Most ISO
 
 MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, GitHub Copilot and Cursor read live data.
 
+- [DC Hub](https://gitlab.com/azmartone671/dchub-mcp-server) - Hosted remote MCP server for power grid and interconnection-queue data, ISO markets, electricity prices and data center site selection, including the Data Center Power Index (DCPI), a daily BUILD, CAUTION or AVOID verdict by market. Remote endpoint https://dchub.cloud/mcp. DCHUB_API_KEY is optional. Maintained by the submitter.
 - [PowerStation](https://github.com/Power-Station-Platform/powerstation-plugin) - Hosted MCP server for transmission capacity and reservations from about 60 transmission providers, ISO LMPs, FERC EQR summaries, and your own deals and e-tags. Free account; some tools need a subscription. Maintained by the publisher of this list.
 
 ## License
