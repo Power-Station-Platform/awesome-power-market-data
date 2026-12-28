@@ -68,7 +68,7 @@ Locational marginal prices (LMPs), load, generation and market results. Most ISO
 
 MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, GitHub Copilot and Cursor read live data.
 
-- [LōD Duo](https://lod.io/grid-data) - Hosted MCP server and REST API for electricity market data from 9 North American markets: ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISO-NE, IESO, and AESO. MCP endpoint https://chat.duo.lod.io/mcp uses OAuth sign-in. REST API at https://api.duo.lod.io. Free plan available. Maintained by the submitter.
+- [LōD Duo](https://lod.io/grid-data) - Hosted MCP server and REST API for electricity market data from 9 North American markets: ERCOT, PJM, MISO, SPP, CAISO, NYISO, ISO-NE, IESO, and AESO. MCP endpoint https://chat.duo.lod.io/mcp uses OAuth sign-in. REST API docs at https://docs.duo.lod.io. Free plan available. Maintained by the submitter.
 - [PowerStation](https://github.com/Power-Station-Platform/powerstation-plugin) - Hosted MCP server for transmission capacity and reservations from about 60 transmission providers, ISO LMPs, FERC EQR summaries, and your own deals and e-tags. Free account; some tools need a subscription. Maintained by the publisher of this list.
 
 ## License
